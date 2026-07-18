@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maya — Your AI Spoken English Tutor</title>
+  <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="app__header">
+      <h1>🗣️ Maya — AI Spoken English Tutor</h1>
+      <p class="subtitle">Practice speaking English naturally, with a patient AI teacher.</p>
+    </header>
+
+    <section class="status-row">
+      <span id="status-dot" class="status-dot status-dot--offline"></span>
+      <span id="status-text">Connecting…</span>
+    </section>
+
+    <section class="stage">
+      <div id="mic-orb" class="orb">
+        <svg viewBox="0 0 24 24" class="orb__icon">
+          <path fill="currentColor" d="M12 14a3 3 0 0 0 3-3V6a3 3 0 0 0-6 0v5a3 3 0 0 0 3 3Zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V21h2v-3.08A7 7 0 0 0 19 11h-2Z"/>
+        </svg>
+      </div>
+      <button id="mic-button" class="mic-button" disabled>
+        Start Talking
+      </button>
+      <p class="hint">Tap once to start the conversation. Tap again to stop.</p>
+    </section>
+
+    <section class="transcript" aria-live="polite">
+      <div class="transcript__col">
+        <h2>You said</h2>
+        <p id="input-transcript" class="transcript__text">…</p>
+      </div>
+      <div class="transcript__col">
+        <h2>Maya said</h2>
+        <p id="output-transcript" class="transcript__text">…</p>
+      </div>
+    </section>
+
+    <footer class="app__footer">
+      <p>Built with the Gemini 2.5 Flash Native Audio Dialog (Live API) · No text-to-speech, no speech-to-text services — just native audio, end to end.</p>
+    </footer>
+  </main>
+
+  <script src="/static/js/app.js"></script>
+</body>
+</html>
